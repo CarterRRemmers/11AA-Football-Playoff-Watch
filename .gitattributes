@@ -1,0 +1,3 @@
+# Keep the page byte-for-byte: its self-publish template must match the file exactly
+*.html -text
+*.xlsx binary
